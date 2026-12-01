@@ -1,0 +1,80 @@
+{
+  "report_pages": 7,
+  "embedded_images_equal_original_screenshots": true,
+  "all_screenshots_visually_checked_without_desktop_pet": true,
+  "browser_checks_passed": 10,
+  "tests_passed": 61,
+  "unchanged_W12_files": [
+    "src/todo.ts",
+    "src/ThemeContext.tsx",
+    "src/components/TodoForm.tsx",
+    "src/components/TodoItem.tsx",
+    "src/components/TodoList.tsx",
+    "src/components/ThemeToggle.tsx"
+  ],
+  "images": [
+    {
+      "name": "01-首页.png",
+      "width": 1280,
+      "height": 825,
+      "sha256": "d418ecaf3f89a06fa89c0922cb598137d840aee6c9b8470605175384832e5de4",
+      "origin": "实际生产预览页面直接截图"
+    },
+    {
+      "name": "02-Todo页面.png",
+      "width": 1280,
+      "height": 956,
+      "sha256": "ca20730f1ea03405a7f643834e7dccd836f36807d802f03b0c27b4f713b2c566",
+      "origin": "实际生产预览页面直接截图"
+    },
+    {
+      "name": "03-跨页主题保持.png",
+      "width": 1280,
+      "height": 825,
+      "sha256": "1fdd5a453d01cb594edb36b992d149c3677514883699df6a828d76ae0516b6c0",
+      "origin": "实际生产预览页面直接截图"
+    },
+    {
+      "name": "04-切页返回恢复任务.png",
+      "width": 1280,
+      "height": 956,
+      "sha256": "50be4c00278186aff4bf3dd27b0a4f8e9c539c7a03145f2ade503da8c1c731bb",
+      "origin": "实际生产预览页面直接截图"
+    },
+    {
+      "name": "05-刷新todos.png",
+      "width": 1280,
+      "height": 956,
+      "sha256": "ca20730f1ea03405a7f643834e7dccd836f36807d802f03b0c27b4f713b2c566",
+      "origin": "实际生产预览页面直接截图"
+    },
+    {
+      "name": "06-未知路径404.png",
+      "width": 1280,
+      "height": 825,
+      "sha256": "1947bd35e58402fe90e0ed0e329e0d2c7cbe4b85ccc03287d553251c4f3aadfd",
+      "origin": "实际生产预览页面直接截图"
+    },
+    {
+      "name": "07-手机宽度.png",
+      "width": 390,
+      "height": 1326,
+      "sha256": "9ac7ef42ed7c6ac5235280b0fadea767cb459d5e0d4fb7a90490c1a8b8f657eb",
+      "origin": "实际生产预览页面直接截图"
+    },
+    {
+      "name": "08-类型检查原始日志.png",
+      "width": 1050,
+      "height": 650,
+      "sha256": "73f6b7be9e0597dd76d1e8a4a073b5c522183489d461ace1615c76939581f03e",
+      "origin": "浏览器直接打开实际命令输出TXT文件后截图"
+    },
+    {
+      "name": "09-构建原始日志.png",
+      "width": 1050,
+      "height": 650,
+      "sha256": "b34518d446173ed376306ddd178d9d4c6135c0d945e1d666c71edc57c8efe41f",
+      "origin": "浏览器直接打开实际命令输出TXT文件后截图"
+    }
+  ]
+}

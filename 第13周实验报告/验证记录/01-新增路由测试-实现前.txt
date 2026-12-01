@@ -1,0 +1,2106 @@
+
+> web-week11-todo-v4@4.0.0 test
+> vitest run tests/week13.test.tsx
+
+
+ RUN  v2.1.9 D:/typora/codex/web编程/第13周实验报告/todo-v4-rc
+
+stdout | tests/week13.test.tsx > 首页提供进入 Todo 的链接，导航只标记当前页面
+todos = []
+
+stdout | tests/week13.test.tsx > Todo 离开后从持久化恢复，主题 Provider 在跨页过程中保持
+todos = []
+todos = [{"id":1,"text":"核验生产路由","completed":false}]
+
+stdout | tests/week13.test.tsx > 直接打开 todos 和重挂载读取保存数据
+todos = [{"id":10,"text":"保存的任务","completed":true}]
+todos = [{"id":10,"text":"保存的任务","completed":true}]
+
+stdout | tests/week13.test.tsx > 未知路径显示兜底页，并能返回首页
+todos = []
+
+ ❯ tests/week13.test.tsx (4 tests | 3 failed) 282ms
+   × 首页提供进入 Todo 的链接，导航只标记当前页面 151ms
+     → Unable to find an accessible element with the role "heading" and name "我的学习工作台"
+
+Here are the accessible roles:
+
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "徐楠":
+  [36m<h1 />[39m
+
+  Name "个人介绍":
+  [36m<h2 />[39m
+
+  Name "技能":
+  [36m<h2 />[39m
+
+  Name "作品展示":
+  [36m<h2 />[39m
+
+  Name "Todo 列表 V4.0 React":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"todo-summary"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"empty-message"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "深色主题":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"theme-toggle"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "添加":
+  [36m<button[39m
+    [33mtype[39m=[32m"submit"[39m
+  [36m/>[39m
+
+  Name "全部":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mclass[39m=[32m"is-active"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "未完成":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m""[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "已完成":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m""[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "清除已完成":
+  [36m<button[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"main"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "新的待办事项":
+  [36m<input[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mid[39m=[32m"todo-input"[39m
+    [33mplaceholder[39m=[32m"输入待办事项"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"todo-message"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  list:
+
+  Name "待办事项列表":
+  [36m<ul[39m
+    [33maria-label[39m=[32m"待办事项列表"[39m
+    [33mid[39m=[32m"todo-list"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page"[39m
+      [33mdata-theme[39m=[32m"light"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"avatar"[39m
+        [36m>[39m
+          [0m徐[0m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-info"[39m
+        [36m>[39m
+          [36m<h1>[39m
+            [0m徐楠[0m
+          [36m</h1>[39m
+          [36m<p>[39m
+            [0m前端开发 / 内容创作者[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+          [33mclass[39m=[32m"theme-toggle"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [0m深色主题[0m
+        [36m</button>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"intro"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m个人介绍[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0m喜欢用简洁代码构建有温度的页面，目前专注于交互设计与性能优化。[0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"skills"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m技能[0m
+          [36m</h2>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"skill-list"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0mHTML / CSS[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mJavaScript[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mReact[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mVue[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mGit[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mFigma[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"works"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m作品展示[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0m个人博客页面、响应式网页设计、React Todo 组件重构。[0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"todo"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0mTodo 列表 [0m
+            [36m<small>[39m
+              [0mV4.0 React[0m
+            [36m</small>[39m
+          [36m</h2>[39m
+          [36m<form>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"todo-input"[39m
+            [36m>[39m
+              [0m新的待办事项[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"todo-controls"[39m
+            [36m>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"todo-input"[39m
+                [33mplaceholder[39m=[32m"输入待办事项"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+              [36m<button[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0m添加[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"任务筛选"[39m
+            [33mid[39m=[32m"todo-filters"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mclass[39m=[32m"is-active"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m全部[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"false"[39m
+              [33mclass[39m=[32m""[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m未完成[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"false"[39m
+              [33mclass[39m=[32m""[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m已完成[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m清除已完成[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"todo-summary"[39m
+          [36m>[39m
+            [0m共 [0m
+            [0m0[0m
+            [0m 项 · 未完成 [0m
+            [0m0[0m
+            [0m 项 · 已完成 [0m
+            [0m0[0m
+            [0m 项[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"todo-message"[39m
+            [33mrole[39m=[32m"status"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"empty-message"[39m
+          [36m>[39m
+            [0m当前没有任务[0m
+          [36m</p>[39m
+          [36m<ul[39m
+            [33maria-label[39m=[32m"待办事项列表"[39m
+            [33mid[39m=[32m"todo-list"[39m
+          [36m/>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [0m© 2026 徐楠 · 保持好奇[0m
+      [36m</footer>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × Todo 离开后从持久化恢复，主题 Provider 在跨页过程中保持 87ms
+     → Unable to find an accessible element with the role "link" and name "首页"
+
+Here are the accessible roles:
+
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "徐楠":
+  [36m<h1 />[39m
+
+  Name "个人介绍":
+  [36m<h2 />[39m
+
+  Name "技能":
+  [36m<h2 />[39m
+
+  Name "作品展示":
+  [36m<h2 />[39m
+
+  Name "Todo 列表 V4.0 React":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"todo-summary"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "深色主题":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mclass[39m=[32m"theme-toggle"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "添加":
+  [36m<button[39m
+    [33mtype[39m=[32m"submit"[39m
+  [36m/>[39m
+
+  Name "全部":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mclass[39m=[32m"is-active"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "未完成":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m""[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "已完成":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m""[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "清除已完成":
+  [36m<button[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "完成 核验生产路由":
+  [36m<button[39m
+    [33maria-label[39m=[32m"完成 核验生产路由"[39m
+    [33mdata-action[39m=[32m"toggle"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "编辑 核验生产路由":
+  [36m<button[39m
+    [33maria-label[39m=[32m"编辑 核验生产路由"[39m
+    [33mdata-action[39m=[32m"edit"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "删除 核验生产路由":
+  [36m<button[39m
+    [33maria-label[39m=[32m"删除 核验生产路由"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"main"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "新的待办事项":
+  [36m<input[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mid[39m=[32m"todo-input"[39m
+    [33mplaceholder[39m=[32m"输入待办事项"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"todo-message"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  list:
+
+  Name "待办事项列表":
+  [36m<ul[39m
+    [33maria-label[39m=[32m"待办事项列表"[39m
+    [33mid[39m=[32m"todo-list"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  listitem:
+
+  Name "":
+  [36m<li[39m
+    [33mclass[39m=[32m""[39m
+    [33mdata-id[39m=[32m"1"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page"[39m
+      [33mdata-theme[39m=[32m"dark"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"avatar"[39m
+        [36m>[39m
+          [0m徐[0m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-info"[39m
+        [36m>[39m
+          [36m<h1>[39m
+            [0m徐楠[0m
+          [36m</h1>[39m
+          [36m<p>[39m
+            [0m前端开发 / 内容创作者[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"true"[39m
+          [33mclass[39m=[32m"theme-toggle"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [0m深色主题[0m
+        [36m</button>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"intro"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m个人介绍[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0m喜欢用简洁代码构建有温度的页面，目前专注于交互设计与性能优化。[0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"skills"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m技能[0m
+          [36m</h2>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"skill-list"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0mHTML / CSS[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mJavaScript[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mReact[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mVue[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mGit[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mFigma[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"works"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m作品展示[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0m个人博客页面、响应式网页设计、React Todo 组件重构。[0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"todo"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0mTodo 列表 [0m
+            [36m<small>[39m
+              [0mV4.0 React[0m
+            [36m</small>[39m
+          [36m</h2>[39m
+          [36m<form>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"todo-input"[39m
+            [36m>[39m
+              [0m新的待办事项[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"todo-controls"[39m
+            [36m>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"todo-input"[39m
+                [33mplaceholder[39m=[32m"输入待办事项"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+              [36m<button[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0m添加[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"任务筛选"[39m
+            [33mid[39m=[32m"todo-filters"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mclass[39m=[32m"is-active"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m全部[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"false"[39m
+              [33mclass[39m=[32m""[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m未完成[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"false"[39m
+              [33mclass[39m=[32m""[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m已完成[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m清除已完成[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"todo-summary"[39m
+          [36m>[39m
+            [0m共 [0m
+            [0m1[0m
+            [0m 项 · 未完成 [0m
+            [0m1[0m
+            [0m 项 · 已完成 [0m
+            [0m0[0m
+            [0m 项[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"todo-message"[39m
+            [33mrole[39m=[32m"status"[39m
+          [36m/>[39m
+          [36m<ul[39m
+            [33maria-label[39m=[32m"待办事项列表"[39m
+            [33mid[39m=[32m"todo-list"[39m
+          [36m>[39m
+            [36m<li[39m
+              [33mclass[39m=[32m""[39m
+              [33mdata-id[39m=[32m"1"[39m
+            [36m>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"todo-text"[39m
+              [36m>[39m
+                [0m核验生产路由[0m
+              [36m</span>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"todo-actions"[39m
+              [36m>[39m
+                [36m<button[39m
+                  [33maria-label[39m=[32m"完成 核验生产路由"[39m
+                  [33mdata-action[39m=[32m"toggle"[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0m完成[0m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33maria-label[39m=[32m"编辑 核验生产路由"[39m
+                  [33mdata-action[39m=[32m"edit"[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0m编辑[0m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33maria-label[39m=[32m"删除 核验生产路由"[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0m删除[0m
+                [36m</button>[39m
+              [36m</div>[39m
+            [36m</li>[39m
+          [36m</ul>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [0m© 2026 徐楠 · 保持好奇[0m
+      [36m</footer>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   × 未知路径显示兜底页，并能返回首页 32ms
+     → Unable to find an accessible element with the role "heading" and name "404 页面未找到"
+
+Here are the accessible roles:
+
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "徐楠":
+  [36m<h1 />[39m
+
+  Name "个人介绍":
+  [36m<h2 />[39m
+
+  Name "技能":
+  [36m<h2 />[39m
+
+  Name "作品展示":
+  [36m<h2 />[39m
+
+  Name "Todo 列表 V4.0 React":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"todo-summary"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"empty-message"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "深色主题":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"theme-toggle"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "添加":
+  [36m<button[39m
+    [33mtype[39m=[32m"submit"[39m
+  [36m/>[39m
+
+  Name "全部":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mclass[39m=[32m"is-active"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "未完成":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m""[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "已完成":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m""[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "清除已完成":
+  [36m<button[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"main"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  textbox:
+
+  Name "新的待办事项":
+  [36m<input[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mid[39m=[32m"todo-input"[39m
+    [33mplaceholder[39m=[32m"输入待办事项"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"todo-message"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  list:
+
+  Name "待办事项列表":
+  [36m<ul[39m
+    [33maria-label[39m=[32m"待办事项列表"[39m
+    [33mid[39m=[32m"todo-list"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"page"[39m
+      [33mdata-theme[39m=[32m"light"[39m
+    [36m>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"avatar"[39m
+        [36m>[39m
+          [0m徐[0m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-info"[39m
+        [36m>[39m
+          [36m<h1>[39m
+            [0m徐楠[0m
+          [36m</h1>[39m
+          [36m<p>[39m
+            [0m前端开发 / 内容创作者[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33maria-pressed[39m=[32m"false"[39m
+          [33mclass[39m=[32m"theme-toggle"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [0m深色主题[0m
+        [36m</button>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"intro"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m个人介绍[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0m喜欢用简洁代码构建有温度的页面，目前专注于交互设计与性能优化。[0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"skills"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m技能[0m
+          [36m</h2>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"skill-list"[39m
+          [36m>[39m
+            [36m<span>[39m
+              [0mHTML / CSS[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mJavaScript[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mReact[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mVue[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mGit[0m
+            [36m</span>[39m
+            [36m<span>[39m
+              [0mFigma[0m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"works"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m作品展示[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0m个人博客页面、响应式网页设计、React Todo 组件重构。[0m
+          [36m</p>[39m
+        [36m</section>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"todo"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0mTodo 列表 [0m
+            [36m<small>[39m
+              [0mV4.0 React[0m
+            [36m</small>[39m
+          [36m</h2>[39m
+          [36m<form>[39m
+            [36m<label[39m
+              [33mfor[39m=[32m"todo-input"[39m
+            [36m>[39m
+              [0m新的待办事项[0m
+            [36m</label>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"todo-controls"[39m
+            [36m>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"off"[39m
+                [33mid[39m=[32m"todo-input"[39m
+                [33mplaceholder[39m=[32m"输入待办事项"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+              [36m<button[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0m添加[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"任务筛选"[39m
+            [33mid[39m=[32m"todo-filters"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mclass[39m=[32m"is-active"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m全部[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"false"[39m
+              [33mclass[39m=[32m""[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m未完成[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"false"[39m
+              [33mclass[39m=[32m""[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m已完成[0m
+            [36m</button>[39m
+            [36m<button[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0m清除已完成[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"todo-summary"[39m
+          [36m>[39m
+            [0m共 [0m
+            [0m0[0m
+            [0m 项 · 未完成 [0m
+            [0m0[0m
+            [0m 项 · 已完成 [0m
+            [0m0[0m
+            [0m 项[0m
+          [36m</p>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"todo-message"[39m
+            [33mrole[39m=[32m"status"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"empty-message"[39m
+          [36m>[39m
+            [0m当前没有任务[0m
+          [36m</p>[39m
+          [36m<ul[39m
+            [33maria-label[39m=[32m"待办事项列表"[39m
+            [33mid[39m=[32m"todo-list"[39m
+          [36m/>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [0m© 2026 徐楠 · 保持好奇[0m
+      [36m</footer>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/week13.test.tsx > 首页提供进入 Todo 的链接，导航只标记当前页面
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "我的学习工作台"
+
+Here are the accessible roles:
+
+  banner:
+
+  Name "":
+  <header
+    class="header"
+  />
+
+  --------------------------------------------------
+  heading:
+
+  Name "徐楠":
+  <h1 />
+
+  Name "个人介绍":
+  <h2 />
+
+  Name "技能":
+  <h2 />
+
+  Name "作品展示":
+  <h2 />
+
+  Name "Todo 列表 V4.0 React":
+  <h2 />
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  <p />
+
+  Name "":
+  <p />
+
+  Name "":
+  <p />
+
+  Name "":
+  <p
+    class="todo-summary"
+  />
+
+  Name "":
+  <p
+    class="empty-message"
+  />
+
+  --------------------------------------------------
+  button:
+
+  Name "深色主题":
+  <button
+    aria-pressed="false"
+    class="theme-toggle"
+    type="button"
+  />
+
+  Name "添加":
+  <button
+    type="submit"
+  />
+
+  Name "全部":
+  <button
+    aria-pressed="true"
+    class="is-active"
+    type="button"
+  />
+
+  Name "未完成":
+  <button
+    aria-pressed="false"
+    class=""
+    type="button"
+  />
+
+  Name "已完成":
+  <button
+    aria-pressed="false"
+    class=""
+    type="button"
+  />
+
+  Name "清除已完成":
+  <button
+    type="button"
+  />
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  <main
+    class="main"
+  />
+
+  --------------------------------------------------
+  textbox:
+
+  Name "新的待办事项":
+  <input
+    autocomplete="off"
+    id="todo-input"
+    placeholder="输入待办事项"
+    value=""
+  />
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  <p
+    class="todo-message"
+    role="status"
+  />
+
+  --------------------------------------------------
+  list:
+
+  Name "待办事项列表":
+  <ul
+    aria-label="待办事项列表"
+    id="todo-list"
+  />
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  <footer
+    class="footer"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  <div>
+    <div
+      class="page"
+      data-theme="light"
+    >
+      <header
+        class="header"
+      >
+        <div
+          class="avatar"
+        >
+          徐
+        </div>
+        <div
+          class="header-info"
+        >
+          <h1>
+            徐楠
+          </h1>
+          <p>
+            前端开发 / 内容创作者
+          </p>
+        </div>
+        <button
+          aria-pressed="false"
+          class="theme-toggle"
+          type="button"
+        >
+          深色主题
+        </button>
+      </header>
+      <main
+        class="main"
+      >
+        <section
+          class="intro"
+        >
+          <h2>
+            个人介绍
+          </h2>
+          <p>
+            喜欢用简洁代码构建有温度的页面，目前专注于交互设计与性能优化。
+          </p>
+        </section>
+        <section
+          class="skills"
+        >
+          <h2>
+            技能
+          </h2>
+          <div
+            class="skill-list"
+          >
+            <span>
+              HTML / CSS
+            </span>
+            <span>
+              JavaScript
+            </span>
+            <span>
+              React
+            </span>
+            <span>
+              Vue
+            </span>
+            <span>
+              Git
+            </span>
+            <span>
+              Figma
+            </span>
+          </div>
+        </section>
+        <section
+          class="works"
+        >
+          <h2>
+            作品展示
+          </h2>
+          <p>
+            个人博客页面、响应式网页设计、React Todo 组件重构。
+          </p>
+        </section>
+        <section
+          class="todo"
+        >
+          <h2>
+            Todo 列表 
+            <small>
+              V4.0 React
+            </small>
+          </h2>
+          <form>
+            <label
+              for="todo-input"
+            >
+              新的待办事项
+            </label>
+            <div
+              class="todo-controls"
+            >
+              <input
+                autocomplete="off"
+                id="todo-input"
+                placeholder="输入待办事项"
+                value=""
+              />
+              <button
+                type="submit"
+              >
+                添加
+              </button>
+            </div>
+          </form>
+          <div
+            aria-label="任务筛选"
+            id="todo-filters"
+          >
+            <button
+              aria-pressed="true"
+              class="is-active"
+              type="button"
+            >
+              全部
+            </button>
+            <button
+              aria-pressed="false"
+              class=""
+              type="button"
+            >
+              未完成
+            </button>
+            <button
+              aria-pressed="false"
+              class=""
+              type="button"
+            >
+              已完成
+            </button>
+            <button
+              type="button"
+            >
+              清除已完成
+            </button>
+          </div>
+          <p
+            class="todo-summary"
+          >
+            共 
+            0
+             项 · 未完成 
+            0
+             项 · 已完成 
+            0
+             项
+          </p>
+          <p
+            class="todo-message"
+            role="status"
+          />
+          <p
+            class="empty-message"
+          >
+            当前没有任务
+          </p>
+          <ul
+            aria-label="待办事项列表"
+            id="todo-list"
+          />
+        </section>
+      </main>
+      <footer
+        class="footer"
+      >
+        © 2026 徐楠 · 保持好奇
+      </footer>
+    </div>
+  </div>
+</body>
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ tests/week13.test.tsx:14:17
+     12| test('首页提供进入 Todo 的链接，导航只标记当前页面', () => {
+     13|   render(<App />);
+     14|   expect(screen.getByRole('heading', { name: '我的学习工作台' })).toBe…
+       |                 ^
+     15|   expect(screen.getByRole('link', { name: '首页' }).getAttribute('aria…
+     16|   fireEvent.click(screen.getByRole('link', { name: '进入 Todo' }));
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  tests/week13.test.tsx > Todo 离开后从持久化恢复，主题 Provider 在跨页过程中保持
+TestingLibraryElementError: Unable to find an accessible element with the role "link" and name "首页"
+
+Here are the accessible roles:
+
+  banner:
+
+  Name "":
+  <header
+    class="header"
+  />
+
+  --------------------------------------------------
+  heading:
+
+  Name "徐楠":
+  <h1 />
+
+  Name "个人介绍":
+  <h2 />
+
+  Name "技能":
+  <h2 />
+
+  Name "作品展示":
+  <h2 />
+
+  Name "Todo 列表 V4.0 React":
+  <h2 />
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  <p />
+
+  Name "":
+  <p />
+
+  Name "":
+  <p />
+
+  Name "":
+  <p
+    class="todo-summary"
+  />
+
+  --------------------------------------------------
+  button:
+
+  Name "深色主题":
+  <button
+    aria-pressed="true"
+    class="theme-toggle"
+    type="button"
+  />
+
+  Name "添加":
+  <button
+    type="submit"
+  />
+
+  Name "全部":
+  <button
+    aria-pressed="true"
+    class="is-active"
+    type="button"
+  />
+
+  Name "未完成":
+  <button
+    aria-pressed="false"
+    class=""
+    type="button"
+  />
+
+  Name "已完成":
+  <button
+    aria-pressed="false"
+    class=""
+    type="button"
+  />
+
+  Name "清除已完成":
+  <button
+    type="button"
+  />
+
+  Name "完成 核验生产路由":
+  <button
+    aria-label="完成 核验生产路由"
+    data-action="toggle"
+    type="button"
+  />
+
+  Name "编辑 核验生产路由":
+  <button
+    aria-label="编辑 核验生产路由"
+    data-action="edit"
+    type="button"
+  />
+
+  Name "删除 核验生产路由":
+  <button
+    aria-label="删除 核验生产路由"
+    type="button"
+  />
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  <main
+    class="main"
+  />
+
+  --------------------------------------------------
+  textbox:
+
+  Name "新的待办事项":
+  <input
+    autocomplete="off"
+    id="todo-input"
+    placeholder="输入待办事项"
+    value=""
+  />
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  <p
+    class="todo-message"
+    role="status"
+  />
+
+  --------------------------------------------------
+  list:
+
+  Name "待办事项列表":
+  <ul
+    aria-label="待办事项列表"
+    id="todo-list"
+  />
+
+  --------------------------------------------------
+  listitem:
+
+  Name "":
+  <li
+    class=""
+    data-id="1"
+  />
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  <footer
+    class="footer"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  <div>
+    <div
+      class="page"
+      data-theme="dark"
+    >
+      <header
+        class="header"
+      >
+        <div
+          class="avatar"
+        >
+          徐
+        </div>
+        <div
+          class="header-info"
+        >
+          <h1>
+            徐楠
+          </h1>
+          <p>
+            前端开发 / 内容创作者
+          </p>
+        </div>
+        <button
+          aria-pressed="true"
+          class="theme-toggle"
+          type="button"
+        >
+          深色主题
+        </button>
+      </header>
+      <main
+        class="main"
+      >
+        <section
+          class="intro"
+        >
+          <h2>
+            个人介绍
+          </h2>
+          <p>
+            喜欢用简洁代码构建有温度的页面，目前专注于交互设计与性能优化。
+          </p>
+        </section>
+        <section
+          class="skills"
+        >
+          <h2>
+            技能
+          </h2>
+          <div
+            class="skill-list"
+          >
+            <span>
+              HTML / CSS
+            </span>
+            <span>
+              JavaScript
+            </span>
+            <span>
+              React
+            </span>
+            <span>
+              Vue
+            </span>
+            <span>
+              Git
+            </span>
+            <span>
+              Figma
+            </span>
+          </div>
+        </section>
+        <section
+          class="works"
+        >
+          <h2>
+            作品展示
+          </h2>
+          <p>
+            个人博客页面、响应式网页设计、React Todo 组件重构。
+          </p>
+        </section>
+        <section
+          class="todo"
+        >
+          <h2>
+            Todo 列表 
+            <small>
+              V4.0 React
+            </small>
+          </h2>
+          <form>
+            <label
+              for="todo-input"
+            >
+              新的待办事项
+            </label>
+            <div
+              class="todo-controls"
+            >
+              <input
+                autocomplete="off"
+                id="todo-input"
+                placeholder="输入待办事项"
+                value=""
+              />
+              <button
+                type="submit"
+              >
+                添加
+              </button>
+            </div>
+          </form>
+          <div
+            aria-label="任务筛选"
+            id="todo-filters"
+          >
+            <button
+              aria-pressed="true"
+              class="is-active"
+              type="button"
+            >
+              全部
+            </button>
+            <button
+              aria-pressed="false"
+              class=""
+              type="button"
+            >
+              未完成
+            </button>
+            <button
+              aria-pressed="false"
+              class=""
+              type="button"
+            >
+              已完成
+            </button>
+            <button
+              type="button"
+            >
+              清除已完成
+            </button>
+          </div>
+          <p
+            class="todo-summary"
+          >
+            共 
+            1
+             项 · 未完成 
+            1
+             项 · 已完成 
+            0
+             项
+          </p>
+          <p
+            class="todo-message"
+            role="status"
+          />
+          <ul
+            aria-label="待办事项列表"
+            id="todo-list"
+          >
+            <li
+              class=""
+              data-id="1"
+            >
+              <span
+                class="todo-text"
+              >
+                核验生产路由
+              </span>
+              <div
+                class="todo-actions"
+              >
+                <button
+                  aria-label="完成 核验生产路由"
+                  data-action="toggle"
+                  type="button"
+                >
+                  完成
+                </button>
+                <button
+                  aria-label="编辑 核验生产路由"
+                  data-action="edit"
+                  type="button"
+                >
+                  编辑
+                </button>
+                <button
+                  aria-label="删除 核验生产路由"
+                  type="button"
+                >
+                  删除
+                </button>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+      <footer
+        class="footer"
+      >
+        © 2026 徐楠 · 保持好奇
+      </footer>
+    </div>
+  </div>
+</body>
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ tests/week13.test.tsx:32:26
+     30|   expect(saved).toHaveLength(1);
+     31|   expect(saved[0].text).toBe('核验生产路由');
+     32|   fireEvent.click(screen.getByRole('link', { name: '首页' }));
+       |                          ^
+     33|   expect(screen.getByRole('button', { name: '深色主题' }).getAttribute…
+     34|   expect(screen.queryByText('核验生产路由')).toBeNull();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  tests/week13.test.tsx > 未知路径显示兜底页，并能返回首页
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "404 页面未找到"
+
+Here are the accessible roles:
+
+  banner:
+
+  Name "":
+  <header
+    class="header"
+  />
+
+  --------------------------------------------------
+  heading:
+
+  Name "徐楠":
+  <h1 />
+
+  Name "个人介绍":
+  <h2 />
+
+  Name "技能":
+  <h2 />
+
+  Name "作品展示":
+  <h2 />
+
+  Name "Todo 列表 V4.0 React":
+  <h2 />
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  <p />
+
+  Name "":
+  <p />
+
+  Name "":
+  <p />
+
+  Name "":
+  <p
+    class="todo-summary"
+  />
+
+  Name "":
+  <p
+    class="empty-message"
+  />
+
+  --------------------------------------------------
+  button:
+
+  Name "深色主题":
+  <button
+    aria-pressed="false"
+    class="theme-toggle"
+    type="button"
+  />
+
+  Name "添加":
+  <button
+    type="submit"
+  />
+
+  Name "全部":
+  <button
+    aria-pressed="true"
+    class="is-active"
+    type="button"
+  />
+
+  Name "未完成":
+  <button
+    aria-pressed="false"
+    class=""
+    type="button"
+  />
+
+  Name "已完成":
+  <button
+    aria-pressed="false"
+    class=""
+    type="button"
+  />
+
+  Name "清除已完成":
+  <button
+    type="button"
+  />
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  <main
+    class="main"
+  />
+
+  --------------------------------------------------
+  textbox:
+
+  Name "新的待办事项":
+  <input
+    autocomplete="off"
+    id="todo-input"
+    placeholder="输入待办事项"
+    value=""
+  />
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  <p
+    class="todo-message"
+    role="status"
+  />
+
+  --------------------------------------------------
+  list:
+
+  Name "待办事项列表":
+  <ul
+    aria-label="待办事项列表"
+    id="todo-list"
+  />
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  <footer
+    class="footer"
+  />
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+<body>
+  <div>
+    <div
+      class="page"
+      data-theme="light"
+    >
+      <header
+        class="header"
+      >
+        <div
+          class="avatar"
+        >
+          徐
+        </div>
+        <div
+          class="header-info"
+        >
+          <h1>
+            徐楠
+          </h1>
+          <p>
+            前端开发 / 内容创作者
+          </p>
+        </div>
+        <button
+          aria-pressed="false"
+          class="theme-toggle"
+          type="button"
+        >
+          深色主题
+        </button>
+      </header>
+      <main
+        class="main"
+      >
+        <section
+          class="intro"
+        >
+          <h2>
+            个人介绍
+          </h2>
+          <p>
+            喜欢用简洁代码构建有温度的页面，目前专注于交互设计与性能优化。
+          </p>
+        </section>
+        <section
+          class="skills"
+        >
+          <h2>
+            技能
+          </h2>
+          <div
+            class="skill-list"
+          >
+            <span>
+              HTML / CSS
+            </span>
+            <span>
+              JavaScript
+            </span>
+            <span>
+              React
+            </span>
+            <span>
+              Vue
+            </span>
+            <span>
+              Git
+            </span>
+            <span>
+              Figma
+            </span>
+          </div>
+        </section>
+        <section
+          class="works"
+        >
+          <h2>
+            作品展示
+          </h2>
+          <p>
+            个人博客页面、响应式网页设计、React Todo 组件重构。
+          </p>
+        </section>
+        <section
+          class="todo"
+        >
+          <h2>
+            Todo 列表 
+            <small>
+              V4.0 React
+            </small>
+          </h2>
+          <form>
+            <label
+              for="todo-input"
+            >
+              新的待办事项
+            </label>
+            <div
+              class="todo-controls"
+            >
+              <input
+                autocomplete="off"
+                id="todo-input"
+                placeholder="输入待办事项"
+                value=""
+              />
+              <button
+                type="submit"
+              >
+                添加
+              </button>
+            </div>
+          </form>
+          <div
+            aria-label="任务筛选"
+            id="todo-filters"
+          >
+            <button
+              aria-pressed="true"
+              class="is-active"
+              type="button"
+            >
+              全部
+            </button>
+            <button
+              aria-pressed="false"
+              class=""
+              type="button"
+            >
+              未完成
+            </button>
+            <button
+              aria-pressed="false"
+              class=""
+              type="button"
+            >
+              已完成
+            </button>
+            <button
+              type="button"
+            >
+              清除已完成
+            </button>
+          </div>
+          <p
+            class="todo-summary"
+          >
+            共 
+            0
+             项 · 未完成 
+            0
+             项 · 已完成 
+            0
+             项
+          </p>
+          <p
+            class="todo-message"
+            role="status"
+          />
+          <p
+            class="empty-message"
+          >
+            当前没有任务
+          </p>
+          <ul
+            aria-label="待办事项列表"
+            id="todo-list"
+          />
+        </section>
+      </main>
+      <footer
+        class="footer"
+      >
+        © 2026 徐楠 · 保持好奇
+      </footer>
+    </div>
+  </div>
+</body>
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ tests/week13.test.tsx:53:17
+     51|   window.history.replaceState({}, '', '/missing-week13');
+     52|   render(<App />);
+     53|   expect(screen.getByRole('heading', { name: '404 页面未找到' })).toBe…
+       |                 ^
+     54|   fireEvent.click(screen.getByRole('link', { name: '返回首页' }));
+     55|   expect(window.location.pathname).toBe('/');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 1 passed (4)
+   Start at  20:34:23
+   Duration  2.42s (transform 172ms, setup 0ms, collect 526ms, tests 282ms, environment 1.07s, prepare 184ms)
+

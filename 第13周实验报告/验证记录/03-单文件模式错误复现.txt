@@ -1,0 +1,46 @@
+node_modules/@types/aria-query/index.d.ts(21,61): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/@types/aria-query/index.d.ts(23,59): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/@types/react/index.d.ts(48,7): error TS2304: Cannot find name 'Iterable'.
+node_modules/@types/react/index.d.ts(436,10): error TS2456: Type alias 'ReactNode' circularly references itself.
+node_modules/@types/react/index.d.ts(441,11): error TS2304: Cannot find name 'Iterable'.
+node_modules/react-router-dom/dist/index.d.ts(1,69): error TS2307: Cannot find module 'react-router/dom' or its corresponding type declarations.
+  There are types at 'D:/typora/codex/web编程/第13周实验报告/todo-v4-rc/node_modules/react-router/dist/development/dom-export.d.mts', but this result could not be resolved under your current 'moduleResolution' setting. Consider updating to 'node16', 'nodenext', or 'bundler'.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(413,5): error TS18028: Private identifiers are only available when targeting ECMAScript 2015 and higher.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(418,24): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1355,6): error TS2456: Type alias 'Serializable' circularly references itself.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1357,44): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1357,78): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,214): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,238): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,282): error TS2552: Cannot find name 'ReadonlyMap'. Did you mean 'Readonly'?
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,314): error TS2552: Cannot find name 'ReadonlyMap'. Did you mean 'Readonly'?
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,366): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,381): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,411): error TS2304: Cannot find name 'ReadonlySet'.
+node_modules/react-router/dist/development/data-DNyB6ouY.d.ts(1399,434): error TS2304: Cannot find name 'ReadonlySet'.
+node_modules/react-router/dist/development/index-react-server-client-DxC4rwQS.d.ts(92,81): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/index-react-server-client-DxC4rwQS.d.ts(93,284): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/index-react-server-client-DxC4rwQS.d.ts(167,30): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/index.d.ts(8,8): error TS1259: Module '"D:/typora/codex/web\u7F16\u7A0B/\u7B2C13\u5468\u5B9E\u9A8C\u62A5\u544A/todo-v4-rc/node_modules/@types/react/index"' can only be default-imported using the 'esModuleInterop' flag
+node_modules/react-router/dist/development/index.d.ts(1448,63): error TS2304: Cannot find name 'Iterable'.
+node_modules/react-router/dist/development/instrumentation-z0GQ7yJ2.d.ts(228,32): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/instrumentation-z0GQ7yJ2.d.ts(290,15): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+node_modules/react-router/dist/development/instrumentation-z0GQ7yJ2.d.ts(294,15): error TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/App.tsx(2,41): error TS6142: Module './ThemeContext' was resolved to 'D:/typora/codex/web编程/第13周实验报告/todo-v4-rc/src/ThemeContext.tsx', but '--jsx' is not set.
+src/App.tsx(3,26): error TS6142: Module './pages/HomePage' was resolved to 'D:/typora/codex/web编程/第13周实验报告/todo-v4-rc/src/pages/HomePage.tsx', but '--jsx' is not set.
+src/App.tsx(4,26): error TS6142: Module './pages/TodoPage' was resolved to 'D:/typora/codex/web编程/第13周实验报告/todo-v4-rc/src/pages/TodoPage.tsx', but '--jsx' is not set.
+src/App.tsx(5,30): error TS6142: Module './pages/NotFoundPage' was resolved to 'D:/typora/codex/web编程/第13周实验报告/todo-v4-rc/src/pages/NotFoundPage.tsx', but '--jsx' is not set.
+src/App.tsx(10,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(11,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(12,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(15,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(24,5): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(25,7): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(26,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(27,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(28,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(28,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(29,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(29,41): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(30,11): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/App.tsx(30,36): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.

@@ -1,0 +1,27 @@
+{
+  "reference_sha256": "e1d92823f8c479a5431b2b5684ef5e32229b0be91b17554d41b95140992d86bc",
+  "final_sha256": "3d244e13aa2cf75177404fecbcbd942e43ab6b3067e9bb64196b96fd3b92c1c4",
+  "preserved_package_parts": [
+    "_rels/.rels",
+    "docProps/core.xml",
+    "docProps/app.xml",
+    "word/styles.xml",
+    "word/stylesWithEffects.xml",
+    "word/settings.xml",
+    "word/webSettings.xml",
+    "word/fontTable.xml",
+    "word/theme/theme1.xml",
+    "customXml/item1.xml",
+    "customXml/_rels/item1.xml.rels",
+    "customXml/itemProps1.xml",
+    "word/numbering.xml",
+    "docProps/thumbnail.jpeg"
+  ],
+  "editable_package_parts": [
+    "[Content_Types].xml",
+    "word/_rels/document.xml.rels",
+    "word/document.xml"
+  ],
+  "source_geometry_preserved": true,
+  "untouched_source_paragraphs_preserved": true
+}

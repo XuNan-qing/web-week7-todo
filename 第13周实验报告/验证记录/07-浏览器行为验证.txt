@@ -1,0 +1,12 @@
+首页可见元素：首页,待办事项,我的学习工作台,进入 Todo
+PASS 首页与当前导航状态: / 显示 HomePage，首页有 aria-current=page
+PASS Link 站内切换: URL 变为 /todos，同一个 document 保持，没有整页导航
+Todo 可见按钮：深色主题
+PASS 原 Todo 增改与完成状态: 添加两项、编辑第二项、完成第一项均成功
+PASS 跨页任务与主题: 已保存任务从 localStorage 恢复；主题保持深色；未提交草稿因 TodoPage 卸载而清空
+PASS 刷新深层路径: /todos 刷新仍渲染 TodoPage 并保留任务；主题按 W12 规则回到亮色
+PASS 浏览器前进后退: 后退到 /todos 恢复任务，前进到 / 显示首页
+PASS 未知路径与返回: /does-not-exist 显示404，返回首页链接可用
+PASS 原 Todo 筛选清除与删除: 筛选、清除已完成、删除均正常
+PASS 窄屏显示: 390px 宽度页面没有横向溢出
+PASS 浏览器错误: 无 pageerror 和 console.error
