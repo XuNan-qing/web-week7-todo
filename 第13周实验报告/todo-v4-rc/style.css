@@ -1,0 +1,447 @@
+/* 基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* W13 页面导航，原 Todo 样式继续沿用。 */
+.site-nav {
+  max-width: 60rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.8rem 1.2rem;
+  background: #fff;
+  border-bottom: 1px solid #dce8ff;
+}
+
+.site-brand {
+  margin-right: auto;
+  font-weight: bold;
+  color: #365ca6;
+}
+
+.site-nav a,
+.page-links a {
+  color: #365ca6;
+  text-underline-offset: 0.25em;
+}
+
+.site-nav a {
+  padding: 0.45rem 0.8rem;
+  text-decoration: none;
+  border-radius: 0.35rem;
+}
+
+.site-nav a.is-current {
+  background: #dce8ff;
+  font-weight: bold;
+}
+
+.site-nav a:focus-visible,
+.page a:focus-visible {
+  outline: 3px solid #91b6ff;
+  outline-offset: 3px;
+}
+
+.landing-main {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.version-label {
+  color: #526584;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.6rem;
+}
+
+.primary-link {
+  display: inline-block;
+  margin-top: 1.3rem;
+  padding: 0.7rem 1.2rem;
+  border-radius: 0.4rem;
+  background: #4874cb;
+  color: #fff !important;
+  text-decoration: none;
+}
+
+.page-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 1.5rem;
+}
+
+.site-nav[data-theme='dark'] {
+  background: #101827;
+  border-color: #293c5e;
+}
+
+[data-theme='dark'] :is(.site-brand, .site-nav a, .page-links a, .version-label) {
+  color: #bed2ff;
+}
+
+[data-theme='dark'] .site-nav a.is-current,
+.site-nav[data-theme='dark'] a.is-current {
+  background: #293c5e;
+}
+
+body {
+  background: #eef4ff;
+  font-family: 'Microsoft YaHei', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* 页面布局 */
+.page {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 2rem;
+  background: #4874cb;
+  color: white;
+  text-align: center;
+}
+
+.avatar {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background: white;
+  color: #4874cb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.header-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-info h1 {
+  font-size: 2rem;
+}
+
+.header-info p {
+  font-size: 1rem;
+}
+
+.main {
+  flex: 1;
+  padding: 1.2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+section {
+  min-width: 0;
+  background: #f4f7ff;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+}
+
+section h2 {
+  color: #4874cb;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* 技能标签 */
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.skill-list span {
+  background: #dce8ff;
+  color: #4874cb;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.95rem;
+}
+
+/* Todo 输入区域 */
+.todo label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.todo-controls {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.todo-controls input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem;
+  border: 1px solid #aabfe5;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+.todo-controls button {
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: #4874cb;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.todo-controls button:hover {
+  background: #365ca6;
+}
+
+.todo :focus-visible {
+  outline: 3px solid #91b6ff;
+  outline-offset: 2px;
+}
+
+/* 筛选按钮 */
+#todo-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+#todo-filters button {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #4874cb;
+  border-radius: 0.3rem;
+  background: white;
+  color: #4874cb;
+  font: inherit;
+  cursor: pointer;
+}
+
+#todo-filters button.is-active {
+  background: #4874cb;
+  color: white;
+}
+
+/* 提示和任务列表 */
+.todo-message {
+  min-height: 1.5em;
+  margin-top: 0.5rem;
+  color: #9c3434;
+}
+
+#todo-list {
+  padding-left: 1.5rem;
+}
+
+#todo-list li {
+  padding: 0.4rem 0;
+  overflow-wrap: anywhere;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+#todo-list li.done .todo-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+#todo-list li button {
+  margin-left: 1rem;
+  padding: 0.25rem 0.6rem;
+  border: 0;
+  border-radius: 0.3rem;
+  background: #c43d3d;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+#todo-list li button[data-action='edit'] {
+  background: #4874cb;
+}
+
+/* 页脚 */
+.todo h2 small {
+  font-size: 0.75rem;
+  margin-left: 0.75rem;
+  font-weight: normal;
+}
+.todo-summary {
+  margin-top: 0.8rem;
+  color: #526584;
+}
+.empty-message {
+  color: #66758d;
+}
+.todo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+#todo-list li button {
+  margin-left: 0;
+}
+#todo-list li button[data-action='toggle'] {
+  background: #3c755d;
+}
+.todo-edit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+.todo-edit input {
+  margin-left: 0.6rem;
+  padding: 0.4rem;
+  font: inherit;
+  max-width: 100%;
+}
+@media (max-width: 599px) {
+  #todo-list li {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.footer {
+  background: #4874cb;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* 平板布局 */
+@media (min-width: 600px) {
+  .header {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .main {
+    padding: 2rem;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .intro,
+  .works,
+  .todo {
+    grid-column: span 2;
+  }
+}
+
+/* 大屏布局 */
+@media (min-width: 1000px) {
+  .page {
+    max-width: 60rem;
+  }
+
+  .main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .intro,
+  .works {
+    grid-column: span 1;
+  }
+
+  .todo {
+    grid-column: span 3;
+  }
+}
+
+/* 主题由 React 根容器的 data-theme 控制。 */
+.theme-toggle {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid currentColor;
+  border-radius: 0.4rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme-toggle[aria-pressed='true'] {
+  background: #bed2ff;
+  color: #172448;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.page[data-theme='dark'] {
+  color-scheme: dark;
+  background: #101827;
+  color: #e8eefb;
+  box-shadow: 0 0 0 100vmax #0b1220;
+}
+
+[data-theme='dark'] :is(.header, .footer) {
+  background: #223660;
+}
+
+[data-theme='dark'] section {
+  background: #1a2940;
+}
+
+[data-theme='dark'] :is(section h2, #todo-filters button) {
+  color: #bed2ff;
+}
+
+[data-theme='dark'] .skill-list span {
+  background: #293c5e;
+  color: #d2e0ff;
+}
+
+[data-theme='dark'] :is(#todo-filters button, .todo input) {
+  background: #121e32;
+  border-color: #7291c1;
+}
+
+[data-theme='dark'] #todo-filters button.is-active {
+  background: #bed2ff;
+  color: #172448;
+}
+
+[data-theme='dark'] :is(.todo-summary, .empty-message, #todo-list li.done .todo-text) {
+  color: #b4c2d9;
+}
+
+[data-theme='dark'] .todo-message {
+  color: #ffb7b7;
+}
+
+@media (min-width: 600px) {
+  .theme-toggle {
+    margin-left: auto;
+  }
+}
