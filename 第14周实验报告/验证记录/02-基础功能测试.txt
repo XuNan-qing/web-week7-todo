@@ -1,0 +1,22 @@
+
+ RUN  v2.1.9 D:/typora/codex/web编程/第14周实验报告/todo-v4
+
+stdout | tests/week14.test.tsx > ArchivePage 独立保存内存任务，不读取或覆盖 TodoPage 存储
+[TodoItem render] 1 任务B
+[TodoItem render] 1 任务A
+todos = [{"id":1,"text":"任务A","completed":false}]
+
+stdout | tests/week14.test.tsx > 关键词筛选与状态筛选组合，不改写已保存任务
+[TodoItem render] 1 完成报告
+[TodoItem render] 2 检查截图
+todos = [{"id":1,"text":"完成报告","completed":false},{"id":2,"text":"检查截图","completed":true}]
+[TodoItem render] 1 完成报告
+
+ ✓ tests/week14.test.tsx > ArchivePage 独立保存内存任务，不读取或覆盖 TodoPage 存储
+ ✓ tests/week14.test.tsx > 关键词筛选与状态筛选组合，不改写已保存任务
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  14:31:25
+   Duration  2.63s (transform 177ms, setup 0ms, collect 605ms, tests 165ms, environment 1.37s, prepare 202ms)
+

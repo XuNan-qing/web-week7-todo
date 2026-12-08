@@ -1,6 +1,32 @@
 # Web 编程课程实验
 
-本仓库保存 Todo 课程实验。最新的第13周 V4.0 RC 在第12周 React + TypeScript Todo 基础上接入 React Router，保留原有业务组件、主题 Context 和 localStorage 持久化。
+最新的第14周 V4.0 在第13周 React Router Todo 项目上抽离 useTodos，新增独立内存演示页，并完成渲染观察与优化。较早周次继续保留。
+
+## 第14周材料
+
+- [项目源码和运行说明](第14周实验报告/todo-v4/使用说明.md)
+- [AI协作日志](第14周实验报告/%5B徐楠%5D%5B2024150218%5DAI协作日志W14.docx)
+- [完整提交包](第14周实验报告/第14周实验提交包.zip)
+- [真实截图](第14周实验报告/截图/)
+- [实测记录](第14周实验报告/验证记录/)
+
+```sh
+git clone https://github.com/XuNan-qing/web-week7-todo.git
+cd web-week7-todo
+cd "第14周实验报告/todo-v4"
+npm ci
+npm run dev
+```
+
+`npm run check`执行ESLint、Prettier、64项测试和生产构建；构建后用`npm run preview`预览。生产浏览器11项检查通过。`/`为首页，`/todos`为持久化待办页，`/archive`为纯内存独立状态演示，其余路径404。静态托管需要配置深层路径回退。
+
+两页分别调用Hook不会自动共享状态。TodoPage维持原持久化，ArchivePage离开即重置。本周保留各页独立方案，不增加共享Todo Context。
+
+开发模式3条任务、连续5次按键，关键词输入的TodoItem日志从30条减少到0条；原新建任务框前后均为0。保留StrictMode并排除首次挂载，不把日志数量解释为DOM提交数或速度结果。
+
+锁定的历史依赖在npm ci中报告19项审计告警，详细原始输出见验证记录。报告中提问前的个人判断由技术整理稿给出，需本人核对。
+
+## 第13周及更早材料
 
 ## 第13周材料
 

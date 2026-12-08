@@ -1,0 +1,10 @@
+{
+  "stage": "after",
+  "mode": "Vite dev + React StrictMode",
+  "items": 3,
+  "keystrokes": 5,
+  "form_item_renders": 0,
+  "query_item_renders": 0,
+  "query_logs": [],
+  "note": "排除首次挂载；统计组件函数日志，不代表DOM提交次数或耗时"
+}

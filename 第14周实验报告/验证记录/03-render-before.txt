@@ -1,0 +1,33 @@
+before: Vite dev + StrictMode; 3 items; 5 sequential keypresses; initial mount excluded.
+New task input: 0 TodoItem render logs
+Query input: 30 TodoItem render logs
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 1 abcde-任务1
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 2 abcde-任务2
+[TodoItem render] 3 abcde-任务3
+[TodoItem render] 3 abcde-任务3

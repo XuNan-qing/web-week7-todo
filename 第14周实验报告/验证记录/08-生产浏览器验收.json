@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "name": "首页与四路由导航",
+      "result": "通过"
+    },
+    {
+      "name": "TodoPage添加任务A并持久化",
+      "result": "通过"
+    },
+    {
+      "name": "ArchivePage只显示任务B，未读取或覆盖持久化任务A",
+      "result": "通过"
+    },
+    {
+      "name": "ArchivePage复用新增、切换和删除操作",
+      "result": "通过"
+    },
+    {
+      "name": "回到TodoPage保留A且不存在B",
+      "result": "通过"
+    },
+    {
+      "name": "ArchivePage离开及刷新均重置内存状态",
+      "result": "通过"
+    },
+    {
+      "name": "TodoPage刷新保留任务A",
+      "result": "通过"
+    },
+    {
+      "name": "编辑、完成、状态筛选和关键词筛选正确",
+      "result": "通过"
+    },
+    {
+      "name": "原ThemeProvider跨页保持主题",
+      "result": "通过"
+    },
+    {
+      "name": "未知路径404兜底",
+      "result": "通过"
+    },
+    {
+      "name": "生产预览无浏览器错误",
+      "result": "通过"
+    }
+  ],
+  "errors": []
+}

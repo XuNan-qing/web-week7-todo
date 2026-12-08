@@ -1,0 +1,4 @@
+*.docx binary
+*.png binary
+*.zip binary
+验证记录/** -text

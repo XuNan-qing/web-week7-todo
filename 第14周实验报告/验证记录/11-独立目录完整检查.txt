@@ -1,0 +1,147 @@
+
+> web-week14-todo-v4@4.0.0 check
+> npm run lint && npm run format:check && npm test && npm run build
+
+
+> web-week14-todo-v4@4.0.0 lint
+> eslint src/ --ext .ts,.tsx --max-warnings 0
+
+
+> web-week14-todo-v4@4.0.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> web-week14-todo-v4@4.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 D:/typora/codex/.worktrees/web-week14/第14周实验报告/todo-v4
+
+ ✓ tests/immutable.test.ts (4 tests) 8ms
+ ✓ tests/basic.test.ts (5 tests) 8ms
+ ✓ tests/manual.test.ts (5 tests) 9ms
+ ✓ tests/boundaries.test.ts (37 tests) 14ms
+stdout | tests/week12.test.tsx > 主题按钮同步更新页面主题，保留当前任务
+[TodoItem render] 1 测试任务
+todos = [{"id":1,"text":"测试任务","completed":false}]
+
+stdout | tests/week12.test.tsx > StrictMode 首次写入和重挂载均保留预存任务，切换主题不触发待办保存
+[TodoItem render] 1 测试任务
+[TodoItem render] 1 测试任务
+todos = [{"id":1,"text":"测试任务","completed":false}]
+todos = [{"id":1,"text":"测试任务","completed":false}]
+[TodoItem render] 1 测试任务
+todos = [{"id":1,"text":"测试任务","completed":false}]
+
+ ✓ tests/week12.test.tsx (2 tests) 180ms
+stdout | tests/week14.test.tsx > ArchivePage 独立保存内存任务，不读取或覆盖 TodoPage 存储
+[TodoItem render] 1 任务B
+[TodoItem render] 1 任务A
+todos = [{"id":1,"text":"任务A","completed":false}]
+
+stdout | tests/week14.test.tsx > 关键词筛选与状态筛选组合，不改写已保存任务
+[TodoItem render] 1 完成报告
+[TodoItem render] 2 检查截图
+todos = [{"id":1,"text":"完成报告","completed":false},{"id":2,"text":"检查截图","completed":true}]
+
+stdout | tests/week14.test.tsx > 页面输入未改变任务内容时，TodoItem 不重复执行渲染
+[TodoItem render] 1 abcde任务
+todos = [{"id":1,"text":"abcde任务","completed":false}]
+
+ ✓ tests/week14.test.tsx (3 tests) 222ms
+stdout | tests/week13.test.tsx > 首页提供进入 Todo 的链接，导航只标记当前页面
+todos = []
+
+stdout | tests/week13.test.tsx > Todo 离开后从持久化恢复，主题 Provider 在跨页过程中保持
+todos = []
+[TodoItem render] 1 核验生产路由
+todos = [{"id":1,"text":"核验生产路由","completed":false}]
+[TodoItem render] 1 核验生产路由
+todos = [{"id":1,"text":"核验生产路由","completed":false}]
+
+stdout | tests/week13.test.tsx > 直接打开 todos 和重挂载读取保存数据
+[TodoItem render] 10 保存的任务
+todos = [{"id":10,"text":"保存的任务","completed":true}]
+[TodoItem render] 10 保存的任务
+todos = [{"id":10,"text":"保存的任务","completed":true}]
+
+ ✓ tests/week13.test.tsx (4 tests) 285ms
+stdout | tests/components.test.tsx > 添加后清空受控输入，切换和删除更新页面
+todos = []
+[TodoItem render] 1 任务A
+todos = [{"id":1,"text":"任务A","completed":false}]
+[TodoItem render] 1 任务A
+todos = [{"id":1,"text":"任务A","completed":true}]
+todos = []
+
+stdout | tests/components.test.tsx > 空白不入库，重复文本以不同ID独立操作
+todos = []
+[TodoItem render] 1 任务A
+todos = [{"id":1,"text":"任务A","completed":false}]
+[TodoItem render] 2 任务A
+todos = [{"id":1,"text":"任务A","completed":false},{"id":2,"text":"任务A","completed":false}]
+todos = [{"id":2,"text":"任务A","completed":false}]
+
+stdout | tests/components.test.tsx > 快速连续添加不会丢失任务，HTML作为文本呈现
+todos = []
+[TodoItem render] 1 第一项
+todos = [{"id":1,"text":"第一项","completed":false}]
+[TodoItem render] 2 <img src=x onerror=alert(1)>
+todos = [{"id":1,"text":"第一项","completed":false},{"id":2,"text":"<img src=x onerror=alert(1)>","completed":false}]
+
+stdout | tests/components.test.tsx > 编辑后筛选保持正确，刷新可恢复保存结果
+todos = []
+[TodoItem render] 1 任务A
+todos = [{"id":1,"text":"任务A","completed":false}]
+[TodoItem render] 1 任务A
+[TodoItem render] 1 任务A
+[TodoItem render] 1 更新任务
+todos = [{"id":1,"text":"更新任务","completed":false}]
+[TodoItem render] 1 更新任务
+todos = [{"id":1,"text":"更新任务","completed":true}]
+[TodoItem render] 1 更新任务
+todos = [{"id":1,"text":"更新任务","completed":true}]
+
+ ✓ tests/components.test.tsx (4 tests) 390ms
+
+ Test Files  8 passed (8)
+      Tests  64 passed (64)
+   Start at  14:39:09
+   Duration  2.70s (transform 653ms, setup 0ms, collect 2.75s, tests 1.12s, environment 4.76s, prepare 1.46s)
+
+
+> web-week14-todo-v4@4.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 34 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.44 kB │ gzip:  0.30 kB
+dist/assets/index-DmYsVfX9.css    5.69 kB │ gzip:  1.69 kB
+dist/assets/index-qJAeS4P0.js   267.89 kB │ gzip: 85.22 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/react-router/dist/development/index.mjs" may not be preserved when bundling.
+    ╭─[ node_modules/react-router/dist/development/index.mjs:11:1 ]
+    │
+ 11 │ "use client";
+    │ ──────┬──────  
+    │       ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/react-router/dist/development/dom-export.mjs" may not be preserved when bundling.
+    ╭─[ node_modules/react-router/dist/development/dom-export.mjs:11:1 ]
+    │
+ 11 │ "use client";
+    │ ──────┬──────  
+    │       ╰──────── module level directive may not be preserved
+    │ 
+    │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+────╯
+
+✓ built in 284ms

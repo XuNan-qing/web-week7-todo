@@ -1,0 +1,9 @@
+{
+  "reference_sha256": "9221cf53ba7413e05c426d8f2d6a6df5e6bf8efdf9ba1fd2be7863de9d8e0fb2",
+  "final_sha256": "609ccfd4b8c45635559e9d82eca1ff7482e0a76ff9459083e8013ea67dcb7957",
+  "preserve_only_parts_unchanged": true,
+  "section_geometry_unchanged": true,
+  "questions_and_order_preserved": true,
+  "embedded_images": 2,
+  "student_pre_prompt_judgment": "技术整理稿，待本人核对；未捏造历史Prompt或手工修改"
+}

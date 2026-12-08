@@ -1,0 +1,56 @@
+
+ RUN  v2.1.9 D:/typora/codex/web编程/第14周实验报告/todo-v4
+
+stdout | tests/week14.test.tsx > 关键词筛选与状态筛选组合，不改写已保存任务
+todos = [{"id":1,"text":"完成报告","completed":false},{"id":2,"text":"检查截图","completed":true}]
+
+ × tests/week14.test.tsx > ArchivePage 独立保存内存任务，不读取或覆盖 TodoPage 存储
+   → expected null to be truthy
+ × tests/week14.test.tsx > 关键词筛选与状态筛选组合，不改写已保存任务
+   → expected null to be truthy
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/week14.test.tsx > ArchivePage 独立保存内存任务，不读取或覆盖 TodoPage 存储
+AssertionError: expected null to be truthy
+
+- Expected: 
+true
+
++ Received: 
+null
+
+ ❯ tests/week14.test.tsx:11:73
+      9|   window.history.replaceState({}, '', '/archive');
+     10|   render(<App />);
+     11|   expect(screen.queryByRole('heading', { name: 'ArchivePage 独立状态演…
+       |                                                                         ^
+     12|   expect(screen.queryByText('任务A')).toBeNull();
+     13|   fireEvent.change(screen.getByLabelText('新的待办事项'), { target: { …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/week14.test.tsx > 关键词筛选与状态筛选组合，不改写已保存任务
+AssertionError: expected null to be truthy
+
+- Expected: 
+true
+
++ Received: 
+null
+
+ ❯ tests/week14.test.tsx:29:44
+     27|   ]));
+     28|   render(<App />);
+     29|   expect(screen.queryByLabelText('筛选关键词')).toBeTruthy();
+       |                                            ^
+     30|   fireEvent.change(screen.getByLabelText('筛选关键词'), { target: { va…
+     31|   expect(screen.getByText('完成报告')).toBeTruthy();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed (2)
+   Start at  14:30:14
+   Duration  4.33s (transform 1.11s, setup 0ms, collect 2.21s, tests 108ms, environment 1.47s, prepare 222ms)
+

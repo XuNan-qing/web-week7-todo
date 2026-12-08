@@ -1,0 +1,12 @@
+DOM: [ '首页', '待办事项', '独立状态演示', '我的学习工作台' ]
+PASS 首页与四路由导航
+PASS TodoPage添加任务A并持久化
+PASS ArchivePage只显示任务B，未读取或覆盖持久化任务A
+PASS ArchivePage复用新增、切换和删除操作
+PASS 回到TodoPage保留A且不存在B
+PASS ArchivePage离开及刷新均重置内存状态
+PASS TodoPage刷新保留任务A
+PASS 编辑、完成、状态筛选和关键词筛选正确
+PASS 原ThemeProvider跨页保持主题
+PASS 未知路径404兜底
+PASS 生产预览无浏览器错误

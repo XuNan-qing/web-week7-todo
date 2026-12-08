@@ -1,0 +1,4 @@
+after: Vite dev + StrictMode; 3 items; 5 sequential keypresses; initial mount excluded.
+New task input: 0 TodoItem render logs
+Query input: 0 TodoItem render logs
+
